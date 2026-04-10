@@ -1,0 +1,44 @@
+{
+  "brampton": {
+    "id": "brampton",
+    "shortName": "Brampton Transit",
+    "longName": "Brampton Transit",
+    "defaultLat": 43.7076048,
+    "defaultLon": -79.7145725,
+    "defaultZoom": 11,
+    "earlyTolerance": 3,
+    "lateTolerance": 5,
+    "feedID": "f-dpz2-bramptontransit",
+    "timezone": "America/New_York",
+    "parquetFile": "brampton_vehicle_positions.parquet",
+    "gtfsDbFile": "brampton_gtfs.db"
+  },
+  "rtd": {
+    "id": "rtd",
+    "shortName": "RTD",
+    "longName": "Regional Transportation District",
+    "defaultLat": 39.7392,
+    "defaultLon": -104.9903,
+    "defaultZoom": 10,
+    "earlyTolerance": 1,
+    "lateTolerance": 5,
+    "feedID": "f-9xj-rtd",
+    "timezone": "America/Denver",
+    "parquetFile": "rtd_vehicle_positions.parquet",
+    "gtfsDbFile": "rtd_gtfs.db"
+  },
+  "brockton": {
+    "id": "brockton",
+    "shortName": "BAT",
+    "longName": "Brockton Area Transit",
+    "defaultLat": 41.9995,
+    "defaultLon": -71.0457,
+    "defaultZoom": 10,
+    "earlyTolerance": 1,
+    "lateTolerance": 5,
+    "feedID": "f-drt1-bat",
+    "timezone": "America/New_York",
+    "parquetFile": "brockton_vehicle_positions.parquet",
+    "gtfsDbFile": "brockton_gtfs.db"
+  }
+}

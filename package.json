@@ -1,0 +1,32 @@
+{
+  "name": "mapviz",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@deck.gl/core": "^8.9.18",
+    "@deck.gl/layers": "^8.9.18",
+    "@deck.gl/mapbox": "^8.9.18",
+    "@deck.gl/react": "^8.9.18",
+    "axios": "^1.7.2",
+    "deck.gl": "^8.9.18",
+    "hyparquet": "^1.7.1",
+    "maplibre-gl": "^4.7.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-map-gl": "^7.1.1",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.1.6",
+    "vite": "^6.2.0"
+  }
+}
